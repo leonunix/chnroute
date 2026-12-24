@@ -332,7 +332,6 @@ add list=CN address=43.248.232.0/22 comment=china-all
 add list=CN address=43.248.244.0/22 comment=china-all
 add list=CN address=43.249.136.0/22 comment=china-all
 add list=CN address=43.249.144.0/22 comment=china-all
-add list=CN address=43.249.168.0/22 comment=china-all
 add list=CN address=43.249.192.0/22 comment=china-all
 add list=CN address=43.249.236.0/22 comment=china-all
 add list=CN address=43.250.4.0/22 comment=china-all
@@ -949,7 +948,6 @@ add list=CN address=103.52.176.0/22 comment=china-all
 add list=CN address=103.52.196.0/22 comment=china-all
 add list=CN address=103.53.124.0/23 comment=china-all
 add list=CN address=103.53.126.0/24 comment=china-all
-add list=CN address=103.53.208.0/24 comment=china-all
 add list=CN address=103.53.211.0/24 comment=china-all
 add list=CN address=103.54.48.0/22 comment=china-all
 add list=CN address=103.55.172.0/22 comment=china-all
@@ -4433,7 +4431,6 @@ add list=chinanet address=59.107.64.0/18 comment=china-net
 add list=chinanet address=59.108.0.0/16 comment=china-net
 add list=chinanet address=59.151.32.0/21 comment=china-net
 add list=chinanet address=59.151.40.0/22 comment=china-net
-add list=chinanet address=59.151.44.0/24 comment=china-net
 add list=chinanet address=59.151.46.0/23 comment=china-net
 add list=chinanet address=59.151.48.0/20 comment=china-net
 add list=chinanet address=59.152.36.0/24 comment=china-net
@@ -6770,6 +6767,7 @@ add list=cmcc address=43.248.101.0/24 comment=china-cmcc
 add list=cmcc address=43.248.117.0/24 comment=china-cmcc
 add list=cmcc address=43.248.130.0/24 comment=china-cmcc
 add list=cmcc address=43.248.132.0/24 comment=china-cmcc
+add list=cmcc address=43.248.134.0/23 comment=china-cmcc
 add list=cmcc address=43.248.136.0/23 comment=china-cmcc
 add list=cmcc address=43.248.138.0/24 comment=china-cmcc
 add list=cmcc address=43.248.143.0/24 comment=china-cmcc
@@ -7301,7 +7299,7 @@ add list=cmcc address=122.115.32.0/19 comment=china-cmcc
 add list=cmcc address=122.144.240.0/24 comment=china-cmcc
 add list=cmcc address=122.200.104.0/22 comment=china-cmcc
 add list=cmcc address=122.200.120.0/22 comment=china-cmcc
-add list=cmcc address=123.49.194.0/24 comment=china-cmcc
+add list=cmcc address=123.49.194.0/23 comment=china-cmcc
 add list=cmcc address=123.49.231.0/24 comment=china-cmcc
 add list=cmcc address=123.49.245.0/24 comment=china-cmcc
 add list=cmcc address=123.58.0.0/20 comment=china-cmcc
@@ -7826,7 +7824,6 @@ add list=unicom address=43.247.188.0/22 comment=china-unicom
 add list=unicom address=43.247.248.0/22 comment=china-unicom
 add list=unicom address=43.248.48.0/22 comment=china-unicom
 add list=unicom address=43.248.108.0/22 comment=china-unicom
-add list=unicom address=43.248.134.0/23 comment=china-unicom
 add list=unicom address=43.248.232.0/22 comment=china-unicom
 add list=unicom address=43.248.244.0/22 comment=china-unicom
 add list=unicom address=43.249.136.0/22 comment=china-unicom
@@ -7948,7 +7945,7 @@ add list=unicom address=59.151.32.0/23 comment=china-unicom
 add list=unicom address=59.151.35.0/24 comment=china-unicom
 add list=unicom address=59.151.36.0/22 comment=china-unicom
 add list=unicom address=59.151.42.0/23 comment=china-unicom
-add list=unicom address=59.151.45.0/24 comment=china-unicom
+add list=unicom address=59.151.44.0/23 comment=china-unicom
 add list=unicom address=59.151.47.0/24 comment=china-unicom
 add list=unicom address=59.151.49.0/24 comment=china-unicom
 add list=unicom address=59.151.50.0/23 comment=china-unicom
@@ -8117,7 +8114,6 @@ add list=unicom address=103.45.171.0/24 comment=china-unicom
 add list=unicom address=103.46.169.0/24 comment=china-unicom
 add list=unicom address=103.47.48.0/22 comment=china-unicom
 add list=unicom address=103.53.127.0/24 comment=china-unicom
-add list=unicom address=103.53.208.0/24 comment=china-unicom
 add list=unicom address=103.53.211.0/24 comment=china-unicom
 add list=unicom address=103.56.60.0/22 comment=china-unicom
 add list=unicom address=103.59.124.0/22 comment=china-unicom
@@ -8374,6 +8370,7 @@ add list=unicom address=113.21.232.0/21 comment=china-unicom
 add list=unicom address=113.31.96.0/19 comment=china-unicom
 add list=unicom address=113.31.144.0/20 comment=china-unicom
 add list=unicom address=113.31.160.0/19 comment=china-unicom
+add list=unicom address=113.31.192.0/20 comment=china-unicom
 add list=unicom address=113.47.112.0/24 comment=china-unicom
 add list=unicom address=113.49.0.0/20 comment=china-unicom
 add list=unicom address=113.56.0.0/15 comment=china-unicom
